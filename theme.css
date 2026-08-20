@@ -1,0 +1,10 @@
+/* CreatorX visual refresh */
+:root{--ink:#11152d;--paper:#fffdfa;--cream:#f4f0e8;--coral:#ff5c46;--purple:#8b6dff;--line:#d9d2c8}
+body{background:radial-gradient(circle at 86% 4%,#ede8ff 0,transparent 17%),var(--paper)}
+.logo{font-size:25px;letter-spacing:-1.8px}.logo>span:first-child{color:var(--purple)}.logo-x{color:var(--coral)!important;font-size:inherit!important;margin-left:1px}
+.nav{border-bottom:1px solid #e7e1d9}.hero{background-image:linear-gradient(90deg,transparent 49.9%,#ece5dc 50%,transparent 50.1%);background-size:100% 100%}.hero h1{font-size:76px;max-width:720px}.hero h1 em{color:var(--purple)}
+.button-dark{background:#171a3a;box-shadow:4px 4px 0 #ffb4a8}.button-coral{box-shadow:4px 4px 0 #ffb4a8}.button-ghost{background:#fffdfa}.button:hover{box-shadow:2px 2px 0 #171a3a;transform:translate(2px,2px)}
+.circle-one{background:linear-gradient(135deg,#ffd0a4,#ff8875)}.circle-two{background:linear-gradient(135deg,#a18aff,#5844c3)}.phone{box-shadow:16px 18px 0 #a18aff}.doodle-star{color:#8b6dff}.card-brief{border-left:3px solid var(--coral)}.floating-card{border-radius:6px}.ticker{background:#171a3a}.ticker span{color:#ff8d79}
+.featured{background:linear-gradient(135deg,#f3efff,#f7efe4)}.creator-card{border:1px solid #e5ded4;border-radius:8px;overflow:hidden;transition:transform .25s,box-shadow .25s}.creator-card:hover{transform:translateY(-8px);box-shadow:0 15px 30px #362e5520}.creator-photo{position:relative}.creator-photo:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#161a3670,transparent 48%)}.creator-photo span{position:relative;z-index:1}.creator-card:nth-child(2){transform:translateY(-20px)}.creator-card:nth-child(2):hover{transform:translateY(-28px)}
+.business-art{border-radius:10px;background:linear-gradient(135deg,#b69eff,#f0b6ce)}.receipt{box-shadow:10px 12px 0 #6a50ca}.quote{border-top:1px solid #e5ded4}.cta{background:linear-gradient(120deg,#ff5c46,#e94077 48%,#7b5bdb)}.cta-star{color:#ffe48c}.footer{border-top:1px solid #e5ded4}
+@media(max-width:760px){.hero{background:none}.hero h1{font-size:51px}.creator-card:nth-child(2),.creator-card:nth-child(2):hover{transform:none}}
